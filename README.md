@@ -61,7 +61,8 @@ wrong on real interiors: it took a dining table for the floor).
 - **Gaussian splat** (optional): [ComfyUI-Sharp](https://github.com/PozzettiAndrea/ComfyUI-Sharp)
   in `custom_nodes` (its SHARP weights download to `models/sharp` on first use). Needs Nuke 17.1+
   (native splats) and the USD 3D system. See *Model licences* below: the SHARP weights are for
-  research / non-commercial use only.
+  research / non-commercial use only. For commercial work, train the splat from the whole
+  sequence with [DBS_SplatTrain](https://github.com/dborrull/DBS_SplatTrain) instead.
 - **Blender** 4.2+ (tested 5.0). Found automatically in Program Files, or set the `blender` knob
   / `$GEO_PROJECTION_BLENDER`.
 - **Nuke** (tested 17.1 Non-commercial), in `~/.nuke/menu.py`:
@@ -283,7 +284,10 @@ licence. It does not ship any weights. Check them before commercial work:
   [huggingface.co/facebook/sam3](https://huggingface.co/facebook/sam3/blob/main/LICENSE).
 - **SHARP** (Apple, via comfyui-sharp; only with **Gaussian splat** on): the weights are under
   Apple's research licence, for research / non-commercial use only,
-  [github.com/apple/ml-sharp](https://github.com/apple/ml-sharp).
+  [github.com/apple/ml-sharp](https://github.com/apple/ml-sharp). For commercial work, use
+  [DBS_SplatTrain](https://github.com/dborrull/DBS_SplatTrain) instead: it trains the splat from
+  the whole sequence with your tracked camera, in the same world as the geometry, with Postshot,
+  Spirula or Brush (and COLMAP for set photos). Check each trainer's own licence too.
 - **Pixal3D** (TencentARC; only with `:mesh` labels): MIT as repackaged by Comfy-Org,
   [huggingface.co/TencentARC/Pixal3D](https://huggingface.co/TencentARC/Pixal3D). Its DINOv3
   image encoder comes from Meta, under Meta's DINOv3 licence: check it too.

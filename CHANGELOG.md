@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- README: for commercial work, a splat trained from the whole sequence with
+  [DBS_SplatTrain](https://github.com/dborrull/DBS_SplatTrain) (Postshot, Spirula or Brush)
+  instead of SHARP, whose weights are non-commercial.
+
 ## 0.9.0 (2026-11-24)
 
 - Renamed AutoProjection -> DBS_SceneProjection (node, menu, README, banner). Python modules,
