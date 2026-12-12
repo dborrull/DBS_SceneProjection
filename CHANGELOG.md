@@ -5,6 +5,8 @@
 - README: for commercial work, a splat trained from the whole sequence with
   [DBS_SplatTrain](https://github.com/dborrull/DBS_SplatTrain) (Postshot, Spirula or Brush)
   instead of SHARP, whose weights are non-commercial.
+- README header: a centred headline, a two-line pitch, links (install, use, changelog,
+  DBS_SplatTrain) and badges (licence, version, Nuke, stars). The author line moved to Credits.
 
 ## 0.9.0 (2026-11-24)
 

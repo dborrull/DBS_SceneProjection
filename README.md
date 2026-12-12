@@ -1,10 +1,22 @@
 ![DBS_SceneProjection: one frame to a projection setup in Nuke](docs/images/banner.jpg)
 
-# DBS_SceneProjection
+<div align="center">
 
-By David Borrull, VFX compositor. MIT licence (see LICENSE). Version 0.9.0 (see CHANGELOG.md).
+# From one frame to a projection setup in Nuke
 
-Nuke gizmo: from one frame of a plate, builds a projection camera and geometry (floor, walls,
+Free, open-source Nuke gizmo. One frame of your plate and your tracked camera in,
+floor, walls and objects out, projected and lined up with the track.
+
+**[Install](#install)** · [How to use](#use) · [Changelog](CHANGELOG.md) · [DBS_SplatTrain](https://github.com/dborrull/DBS_SplatTrain)
+
+![licence MIT](https://img.shields.io/badge/licence-MIT-blue)
+![version 0.9.0](https://img.shields.io/badge/version-0.9.0-blue)
+![Nuke 17.1](https://img.shields.io/badge/Nuke-17.1-orange)
+![stars](https://img.shields.io/github/stars/dborrull/DBS_SceneProjection)
+
+</div>
+
+DBS_SceneProjection is a Nuke gizmo: from one frame of a plate, builds a projection camera and geometry (floor, walls,
 backdrop, and each object as a fitted primitive: box, cylinder, cone, sphere, revolve, or card;
 or relief meshes) and wires them into a projection setup, in Nuke's USD 3D system or the
 classic one. Optionally a Gaussian splat of the plate (Apple SHARP) in the same world.
@@ -311,6 +323,8 @@ licence. It does not ship any weights. Check them before commercial work:
 - `compare_depth_models.py` — MoGe 2 against Depth Anything 3 (focal, scale, shape, edges).
 
 ## Credits
+
+By David Borrull, VFX compositor. MIT licence (see LICENSE).
 
 `geoproj/comfy_client.py`, `geoproj/colour.py` and the template / paste helpers are copied from
 [ComfyBridge](https://github.com/dborrull/nuke-comfy-pipe) (MIT, David Borrull).
